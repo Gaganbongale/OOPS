@@ -1,3 +1,4 @@
+//program to demonstrate library management system.
 #include <iostream>
 #include <string>
 using namespace std;
